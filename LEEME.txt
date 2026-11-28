@@ -3,21 +3,29 @@
   Correo: mfvillablancab@gmail.com
 =====================================
 
-Estructura del proyecto:
+Estructura del proyecto (limpia):
 
 Archivos principales:
 - index.html           → Página de inicio
 - package.json         → Dependencias
-- vite.config.json     → Configuración Vite
+- vite.config.ts       → Configuración Vite
 - tsconfig.json        → Configuración TypeScript
 - .gitignore           → Archivos que NO se suben
 - LEEME.txt            → Este archivo con instrucciones
+- README.md            → Documentación principal
 
 Carpeta src/:
+- src/main.tsx                → Punto de entrada
+- src/index.css               → Estilos globales
 - src/components/studio.tsx   → Pantalla principal del estudio
+- src/components/Assistant.tsx
+- src/components/VideoGenerator.tsx
+- src/components/PracticeMode.tsx
+- src/components/Animation3D.tsx
+- src/components/CharacterLibrary.tsx
+- src/components/SaveModule.tsx
 - src/lib/dances.ts           → Lista de danzas y ritmos
-- src/lib/imagine-video.ts    → Generación de videos con IA
-- src/lib/share.ts            → Compartir en redes sociales
+- src/lib/imagine-video.ts    → Generación de prompts para Grok Imagine
 
 Comandos para usar la app:
   npm install    → Instala todo lo necesario
